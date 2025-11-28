@@ -1,0 +1,974 @@
+<?xml version="1.0"?>
+<ncx version="2005-1" xmlns="http://www.daisy.org/z3986/2005/ncx/">
+  <head>
+    <meta name="dtb:uid" content="unknown"/>
+    <meta name="dtb:depth" content="3"/>
+    <meta name="dtb:totalPageCount" content="0"/>
+    <meta name="dtb:maxPageNumber" content="0"/>
+  </head>
+  <docTitle>
+    <text>The Python Tutorial</text>
+  </docTitle>
+  <navMap>    
+    <navPoint id="navPoint1" playOrder="1">
+      <navLabel>
+        <text>The Python Tutorial</text>
+      </navLabel>
+      <content src="index.xhtml" />  
+    </navPoint>
+    <navPoint id="navPoint2" playOrder="2">
+      <navLabel>
+        <text>Whetting Your Appetite</text>
+      </navLabel>
+      <content src="appetite.xhtml" />  
+    </navPoint>
+    <navPoint id="navPoint3" playOrder="3">
+      <navLabel>
+        <text>Using the Python Interpreter</text>
+      </navLabel>
+      <content src="interpreter.xhtml" />  
+      <navPoint id="navPoint4" playOrder="3">
+        <navLabel>
+          <text>Using the Python Interpreter</text>
+        </navLabel>
+        <content src="interpreter.xhtml" />  
+      </navPoint>
+      <navPoint id="navPoint5" playOrder="4">
+        <navLabel>
+          <text>Invoking the Interpreter</text>
+        </navLabel>
+        <content src="interpreter.xhtml#invoking-the-interpreter" />  
+        <navPoint id="navPoint6" playOrder="4">
+          <navLabel>
+            <text>Invoking the Interpreter</text>
+          </navLabel>
+          <content src="interpreter.xhtml#invoking-the-interpreter" />  
+        </navPoint>
+        <navPoint id="navPoint7" playOrder="5">
+          <navLabel>
+            <text>Argument Passing</text>
+          </navLabel>
+          <content src="interpreter.xhtml#argument-passing" />  
+        </navPoint>
+        <navPoint id="navPoint8" playOrder="6">
+          <navLabel>
+            <text>Interactive Mode</text>
+          </navLabel>
+          <content src="interpreter.xhtml#interactive-mode" />  
+        </navPoint>
+      </navPoint>
+      <navPoint id="navPoint9" playOrder="7">
+        <navLabel>
+          <text>The Interpreter and Its Environment</text>
+        </navLabel>
+        <content src="interpreter.xhtml#the-interpreter-and-its-environment" />  
+        <navPoint id="navPoint10" playOrder="7">
+          <navLabel>
+            <text>The Interpreter and Its Environment</text>
+          </navLabel>
+          <content src="interpreter.xhtml#the-interpreter-and-its-environment" />  
+        </navPoint>
+        <navPoint id="navPoint11" playOrder="8">
+          <navLabel>
+            <text>Source Code Encoding</text>
+          </navLabel>
+          <content src="interpreter.xhtml#source-code-encoding" />  
+        </navPoint>
+      </navPoint>
+    </navPoint>
+    <navPoint id="navPoint12" playOrder="9">
+      <navLabel>
+        <text>An Informal Introduction to Python</text>
+      </navLabel>
+      <content src="introduction.xhtml" />  
+      <navPoint id="navPoint13" playOrder="9">
+        <navLabel>
+          <text>An Informal Introduction to Python</text>
+        </navLabel>
+        <content src="introduction.xhtml" />  
+      </navPoint>
+      <navPoint id="navPoint14" playOrder="10">
+        <navLabel>
+          <text>Using Python as a Calculator</text>
+        </navLabel>
+        <content src="introduction.xhtml#using-python-as-a-calculator" />  
+        <navPoint id="navPoint15" playOrder="10">
+          <navLabel>
+            <text>Using Python as a Calculator</text>
+          </navLabel>
+          <content src="introduction.xhtml#using-python-as-a-calculator" />  
+        </navPoint>
+        <navPoint id="navPoint16" playOrder="11">
+          <navLabel>
+            <text>Numbers</text>
+          </navLabel>
+          <content src="introduction.xhtml#numbers" />  
+        </navPoint>
+        <navPoint id="navPoint17" playOrder="12">
+          <navLabel>
+            <text>Text</text>
+          </navLabel>
+          <content src="introduction.xhtml#text" />  
+        </navPoint>
+        <navPoint id="navPoint18" playOrder="13">
+          <navLabel>
+            <text>Lists</text>
+          </navLabel>
+          <content src="introduction.xhtml#lists" />  
+        </navPoint>
+      </navPoint>
+      <navPoint id="navPoint19" playOrder="14">
+        <navLabel>
+          <text>First Steps Towards Programming</text>
+        </navLabel>
+        <content src="introduction.xhtml#first-steps-towards-programming" />  
+      </navPoint>
+    </navPoint>
+    <navPoint id="navPoint20" playOrder="15">
+      <navLabel>
+        <text>More Control Flow Tools</text>
+      </navLabel>
+      <content src="controlflow.xhtml" />  
+      <navPoint id="navPoint21" playOrder="15">
+        <navLabel>
+          <text>More Control Flow Tools</text>
+        </navLabel>
+        <content src="controlflow.xhtml" />  
+      </navPoint>
+      <navPoint id="navPoint22" playOrder="16">
+        <navLabel>
+          <text>if Statements</text>
+        </navLabel>
+        <content src="controlflow.xhtml#if-statements" />  
+      </navPoint>
+      <navPoint id="navPoint23" playOrder="17">
+        <navLabel>
+          <text>for Statements</text>
+        </navLabel>
+        <content src="controlflow.xhtml#for-statements" />  
+      </navPoint>
+      <navPoint id="navPoint24" playOrder="18">
+        <navLabel>
+          <text>The range() Function</text>
+        </navLabel>
+        <content src="controlflow.xhtml#the-range-function" />  
+      </navPoint>
+      <navPoint id="navPoint25" playOrder="19">
+        <navLabel>
+          <text>break and continue Statements</text>
+        </navLabel>
+        <content src="controlflow.xhtml#break-and-continue-statements" />  
+      </navPoint>
+      <navPoint id="navPoint26" playOrder="20">
+        <navLabel>
+          <text>else Clauses on Loops</text>
+        </navLabel>
+        <content src="controlflow.xhtml#else-clauses-on-loops" />  
+      </navPoint>
+      <navPoint id="navPoint27" playOrder="21">
+        <navLabel>
+          <text>pass Statements</text>
+        </navLabel>
+        <content src="controlflow.xhtml#pass-statements" />  
+      </navPoint>
+      <navPoint id="navPoint28" playOrder="22">
+        <navLabel>
+          <text>match Statements</text>
+        </navLabel>
+        <content src="controlflow.xhtml#match-statements" />  
+      </navPoint>
+      <navPoint id="navPoint29" playOrder="23">
+        <navLabel>
+          <text>Defining Functions</text>
+        </navLabel>
+        <content src="controlflow.xhtml#defining-functions" />  
+      </navPoint>
+      <navPoint id="navPoint30" playOrder="24">
+        <navLabel>
+          <text>More on Defining Functions</text>
+        </navLabel>
+        <content src="controlflow.xhtml#more-on-defining-functions" />  
+        <navPoint id="navPoint31" playOrder="24">
+          <navLabel>
+            <text>More on Defining Functions</text>
+          </navLabel>
+          <content src="controlflow.xhtml#more-on-defining-functions" />  
+        </navPoint>
+        <navPoint id="navPoint32" playOrder="25">
+          <navLabel>
+            <text>Default Argument Values</text>
+          </navLabel>
+          <content src="controlflow.xhtml#default-argument-values" />  
+        </navPoint>
+        <navPoint id="navPoint33" playOrder="26">
+          <navLabel>
+            <text>Keyword Arguments</text>
+          </navLabel>
+          <content src="controlflow.xhtml#keyword-arguments" />  
+        </navPoint>
+        <navPoint id="navPoint34" playOrder="27">
+          <navLabel>
+            <text>Special parameters</text>
+          </navLabel>
+          <content src="controlflow.xhtml#special-parameters" />  
+        </navPoint>
+        <navPoint id="navPoint35" playOrder="28">
+          <navLabel>
+            <text>Arbitrary Argument Lists</text>
+          </navLabel>
+          <content src="controlflow.xhtml#arbitrary-argument-lists" />  
+        </navPoint>
+        <navPoint id="navPoint36" playOrder="29">
+          <navLabel>
+            <text>Unpacking Argument Lists</text>
+          </navLabel>
+          <content src="controlflow.xhtml#unpacking-argument-lists" />  
+        </navPoint>
+        <navPoint id="navPoint37" playOrder="30">
+          <navLabel>
+            <text>Lambda Expressions</text>
+          </navLabel>
+          <content src="controlflow.xhtml#lambda-expressions" />  
+        </navPoint>
+        <navPoint id="navPoint38" playOrder="31">
+          <navLabel>
+            <text>Documentation Strings</text>
+          </navLabel>
+          <content src="controlflow.xhtml#documentation-strings" />  
+        </navPoint>
+        <navPoint id="navPoint39" playOrder="32">
+          <navLabel>
+            <text>Function Annotations</text>
+          </navLabel>
+          <content src="controlflow.xhtml#function-annotations" />  
+        </navPoint>
+      </navPoint>
+      <navPoint id="navPoint40" playOrder="33">
+        <navLabel>
+          <text>Intermezzo: Coding Style</text>
+        </navLabel>
+        <content src="controlflow.xhtml#intermezzo-coding-style" />  
+      </navPoint>
+    </navPoint>
+    <navPoint id="navPoint41" playOrder="34">
+      <navLabel>
+        <text>Data Structures</text>
+      </navLabel>
+      <content src="datastructures.xhtml" />  
+      <navPoint id="navPoint42" playOrder="34">
+        <navLabel>
+          <text>Data Structures</text>
+        </navLabel>
+        <content src="datastructures.xhtml" />  
+      </navPoint>
+      <navPoint id="navPoint43" playOrder="35">
+        <navLabel>
+          <text>More on Lists</text>
+        </navLabel>
+        <content src="datastructures.xhtml#more-on-lists" />  
+        <navPoint id="navPoint44" playOrder="35">
+          <navLabel>
+            <text>More on Lists</text>
+          </navLabel>
+          <content src="datastructures.xhtml#more-on-lists" />  
+        </navPoint>
+        <navPoint id="navPoint45" playOrder="36">
+          <navLabel>
+            <text>Using Lists as Stacks</text>
+          </navLabel>
+          <content src="datastructures.xhtml#using-lists-as-stacks" />  
+        </navPoint>
+        <navPoint id="navPoint46" playOrder="37">
+          <navLabel>
+            <text>Using Lists as Queues</text>
+          </navLabel>
+          <content src="datastructures.xhtml#using-lists-as-queues" />  
+        </navPoint>
+        <navPoint id="navPoint47" playOrder="38">
+          <navLabel>
+            <text>List Comprehensions</text>
+          </navLabel>
+          <content src="datastructures.xhtml#list-comprehensions" />  
+        </navPoint>
+        <navPoint id="navPoint48" playOrder="39">
+          <navLabel>
+            <text>Nested List Comprehensions</text>
+          </navLabel>
+          <content src="datastructures.xhtml#nested-list-comprehensions" />  
+        </navPoint>
+      </navPoint>
+      <navPoint id="navPoint49" playOrder="40">
+        <navLabel>
+          <text>The del statement</text>
+        </navLabel>
+        <content src="datastructures.xhtml#the-del-statement" />  
+      </navPoint>
+      <navPoint id="navPoint50" playOrder="41">
+        <navLabel>
+          <text>Tuples and Sequences</text>
+        </navLabel>
+        <content src="datastructures.xhtml#tuples-and-sequences" />  
+      </navPoint>
+      <navPoint id="navPoint51" playOrder="42">
+        <navLabel>
+          <text>Sets</text>
+        </navLabel>
+        <content src="datastructures.xhtml#sets" />  
+      </navPoint>
+      <navPoint id="navPoint52" playOrder="43">
+        <navLabel>
+          <text>Dictionaries</text>
+        </navLabel>
+        <content src="datastructures.xhtml#dictionaries" />  
+      </navPoint>
+      <navPoint id="navPoint53" playOrder="44">
+        <navLabel>
+          <text>Looping Techniques</text>
+        </navLabel>
+        <content src="datastructures.xhtml#looping-techniques" />  
+      </navPoint>
+      <navPoint id="navPoint54" playOrder="45">
+        <navLabel>
+          <text>More on Conditions</text>
+        </navLabel>
+        <content src="datastructures.xhtml#more-on-conditions" />  
+      </navPoint>
+      <navPoint id="navPoint55" playOrder="46">
+        <navLabel>
+          <text>Comparing Sequences and Other Types</text>
+        </navLabel>
+        <content src="datastructures.xhtml#comparing-sequences-and-other-types" />  
+      </navPoint>
+    </navPoint>
+    <navPoint id="navPoint56" playOrder="47">
+      <navLabel>
+        <text>Modules</text>
+      </navLabel>
+      <content src="modules.xhtml" />  
+      <navPoint id="navPoint57" playOrder="47">
+        <navLabel>
+          <text>Modules</text>
+        </navLabel>
+        <content src="modules.xhtml" />  
+      </navPoint>
+      <navPoint id="navPoint58" playOrder="48">
+        <navLabel>
+          <text>More on Modules</text>
+        </navLabel>
+        <content src="modules.xhtml#more-on-modules" />  
+        <navPoint id="navPoint59" playOrder="48">
+          <navLabel>
+            <text>More on Modules</text>
+          </navLabel>
+          <content src="modules.xhtml#more-on-modules" />  
+        </navPoint>
+        <navPoint id="navPoint60" playOrder="49">
+          <navLabel>
+            <text>Executing modules as scripts</text>
+          </navLabel>
+          <content src="modules.xhtml#executing-modules-as-scripts" />  
+        </navPoint>
+        <navPoint id="navPoint61" playOrder="50">
+          <navLabel>
+            <text>The Module Search Path</text>
+          </navLabel>
+          <content src="modules.xhtml#the-module-search-path" />  
+        </navPoint>
+        <navPoint id="navPoint62" playOrder="51">
+          <navLabel>
+            <text>“Compiled” Python files</text>
+          </navLabel>
+          <content src="modules.xhtml#compiled-python-files" />  
+        </navPoint>
+      </navPoint>
+      <navPoint id="navPoint63" playOrder="52">
+        <navLabel>
+          <text>Standard Modules</text>
+        </navLabel>
+        <content src="modules.xhtml#standard-modules" />  
+      </navPoint>
+      <navPoint id="navPoint64" playOrder="53">
+        <navLabel>
+          <text>The dir() Function</text>
+        </navLabel>
+        <content src="modules.xhtml#the-dir-function" />  
+      </navPoint>
+      <navPoint id="navPoint65" playOrder="54">
+        <navLabel>
+          <text>Packages</text>
+        </navLabel>
+        <content src="modules.xhtml#packages" />  
+        <navPoint id="navPoint66" playOrder="54">
+          <navLabel>
+            <text>Packages</text>
+          </navLabel>
+          <content src="modules.xhtml#packages" />  
+        </navPoint>
+        <navPoint id="navPoint67" playOrder="55">
+          <navLabel>
+            <text>Importing * From a Package</text>
+          </navLabel>
+          <content src="modules.xhtml#importing-from-a-package" />  
+        </navPoint>
+        <navPoint id="navPoint68" playOrder="56">
+          <navLabel>
+            <text>Intra-package References</text>
+          </navLabel>
+          <content src="modules.xhtml#intra-package-references" />  
+        </navPoint>
+        <navPoint id="navPoint69" playOrder="57">
+          <navLabel>
+            <text>Packages in Multiple Directories</text>
+          </navLabel>
+          <content src="modules.xhtml#packages-in-multiple-directories" />  
+        </navPoint>
+      </navPoint>
+    </navPoint>
+    <navPoint id="navPoint70" playOrder="58">
+      <navLabel>
+        <text>Input and Output</text>
+      </navLabel>
+      <content src="inputoutput.xhtml" />  
+      <navPoint id="navPoint71" playOrder="58">
+        <navLabel>
+          <text>Input and Output</text>
+        </navLabel>
+        <content src="inputoutput.xhtml" />  
+      </navPoint>
+      <navPoint id="navPoint72" playOrder="59">
+        <navLabel>
+          <text>Fancier Output Formatting</text>
+        </navLabel>
+        <content src="inputoutput.xhtml#fancier-output-formatting" />  
+        <navPoint id="navPoint73" playOrder="59">
+          <navLabel>
+            <text>Fancier Output Formatting</text>
+          </navLabel>
+          <content src="inputoutput.xhtml#fancier-output-formatting" />  
+        </navPoint>
+        <navPoint id="navPoint74" playOrder="60">
+          <navLabel>
+            <text>Formatted String Literals</text>
+          </navLabel>
+          <content src="inputoutput.xhtml#formatted-string-literals" />  
+        </navPoint>
+        <navPoint id="navPoint75" playOrder="61">
+          <navLabel>
+            <text>The String format() Method</text>
+          </navLabel>
+          <content src="inputoutput.xhtml#the-string-format-method" />  
+        </navPoint>
+        <navPoint id="navPoint76" playOrder="62">
+          <navLabel>
+            <text>Manual String Formatting</text>
+          </navLabel>
+          <content src="inputoutput.xhtml#manual-string-formatting" />  
+        </navPoint>
+        <navPoint id="navPoint77" playOrder="63">
+          <navLabel>
+            <text>Old string formatting</text>
+          </navLabel>
+          <content src="inputoutput.xhtml#old-string-formatting" />  
+        </navPoint>
+      </navPoint>
+      <navPoint id="navPoint78" playOrder="64">
+        <navLabel>
+          <text>Reading and Writing Files</text>
+        </navLabel>
+        <content src="inputoutput.xhtml#reading-and-writing-files" />  
+        <navPoint id="navPoint79" playOrder="64">
+          <navLabel>
+            <text>Reading and Writing Files</text>
+          </navLabel>
+          <content src="inputoutput.xhtml#reading-and-writing-files" />  
+        </navPoint>
+        <navPoint id="navPoint80" playOrder="65">
+          <navLabel>
+            <text>Methods of File Objects</text>
+          </navLabel>
+          <content src="inputoutput.xhtml#methods-of-file-objects" />  
+        </navPoint>
+        <navPoint id="navPoint81" playOrder="66">
+          <navLabel>
+            <text>Saving structured data with json</text>
+          </navLabel>
+          <content src="inputoutput.xhtml#saving-structured-data-with-json" />  
+        </navPoint>
+      </navPoint>
+    </navPoint>
+    <navPoint id="navPoint82" playOrder="67">
+      <navLabel>
+        <text>Errors and Exceptions</text>
+      </navLabel>
+      <content src="errors.xhtml" />  
+      <navPoint id="navPoint83" playOrder="67">
+        <navLabel>
+          <text>Errors and Exceptions</text>
+        </navLabel>
+        <content src="errors.xhtml" />  
+      </navPoint>
+      <navPoint id="navPoint84" playOrder="68">
+        <navLabel>
+          <text>Syntax Errors</text>
+        </navLabel>
+        <content src="errors.xhtml#syntax-errors" />  
+      </navPoint>
+      <navPoint id="navPoint85" playOrder="69">
+        <navLabel>
+          <text>Exceptions</text>
+        </navLabel>
+        <content src="errors.xhtml#exceptions" />  
+      </navPoint>
+      <navPoint id="navPoint86" playOrder="70">
+        <navLabel>
+          <text>Handling Exceptions</text>
+        </navLabel>
+        <content src="errors.xhtml#handling-exceptions" />  
+      </navPoint>
+      <navPoint id="navPoint87" playOrder="71">
+        <navLabel>
+          <text>Raising Exceptions</text>
+        </navLabel>
+        <content src="errors.xhtml#raising-exceptions" />  
+      </navPoint>
+      <navPoint id="navPoint88" playOrder="72">
+        <navLabel>
+          <text>Exception Chaining</text>
+        </navLabel>
+        <content src="errors.xhtml#exception-chaining" />  
+      </navPoint>
+      <navPoint id="navPoint89" playOrder="73">
+        <navLabel>
+          <text>User-defined Exceptions</text>
+        </navLabel>
+        <content src="errors.xhtml#user-defined-exceptions" />  
+      </navPoint>
+      <navPoint id="navPoint90" playOrder="74">
+        <navLabel>
+          <text>Defining Clean-up Actions</text>
+        </navLabel>
+        <content src="errors.xhtml#defining-clean-up-actions" />  
+      </navPoint>
+      <navPoint id="navPoint91" playOrder="75">
+        <navLabel>
+          <text>Predefined Clean-up Actions</text>
+        </navLabel>
+        <content src="errors.xhtml#predefined-clean-up-actions" />  
+      </navPoint>
+      <navPoint id="navPoint92" playOrder="76">
+        <navLabel>
+          <text>Raising and Handling Multiple Unrelated Exceptions</text>
+        </navLabel>
+        <content src="errors.xhtml#raising-and-handling-multiple-unrelated-exceptions" />  
+      </navPoint>
+      <navPoint id="navPoint93" playOrder="77">
+        <navLabel>
+          <text>Enriching Exceptions with Notes</text>
+        </navLabel>
+        <content src="errors.xhtml#enriching-exceptions-with-notes" />  
+      </navPoint>
+    </navPoint>
+    <navPoint id="navPoint94" playOrder="78">
+      <navLabel>
+        <text>Classes</text>
+      </navLabel>
+      <content src="classes.xhtml" />  
+      <navPoint id="navPoint95" playOrder="78">
+        <navLabel>
+          <text>Classes</text>
+        </navLabel>
+        <content src="classes.xhtml" />  
+      </navPoint>
+      <navPoint id="navPoint96" playOrder="79">
+        <navLabel>
+          <text>A Word About Names and Objects</text>
+        </navLabel>
+        <content src="classes.xhtml#a-word-about-names-and-objects" />  
+      </navPoint>
+      <navPoint id="navPoint97" playOrder="80">
+        <navLabel>
+          <text>Python Scopes and Namespaces</text>
+        </navLabel>
+        <content src="classes.xhtml#python-scopes-and-namespaces" />  
+        <navPoint id="navPoint98" playOrder="80">
+          <navLabel>
+            <text>Python Scopes and Namespaces</text>
+          </navLabel>
+          <content src="classes.xhtml#python-scopes-and-namespaces" />  
+        </navPoint>
+        <navPoint id="navPoint99" playOrder="81">
+          <navLabel>
+            <text>Scopes and Namespaces Example</text>
+          </navLabel>
+          <content src="classes.xhtml#scopes-and-namespaces-example" />  
+        </navPoint>
+      </navPoint>
+      <navPoint id="navPoint100" playOrder="82">
+        <navLabel>
+          <text>A First Look at Classes</text>
+        </navLabel>
+        <content src="classes.xhtml#a-first-look-at-classes" />  
+        <navPoint id="navPoint101" playOrder="82">
+          <navLabel>
+            <text>A First Look at Classes</text>
+          </navLabel>
+          <content src="classes.xhtml#a-first-look-at-classes" />  
+        </navPoint>
+        <navPoint id="navPoint102" playOrder="83">
+          <navLabel>
+            <text>Class Definition Syntax</text>
+          </navLabel>
+          <content src="classes.xhtml#class-definition-syntax" />  
+        </navPoint>
+        <navPoint id="navPoint103" playOrder="84">
+          <navLabel>
+            <text>Class Objects</text>
+          </navLabel>
+          <content src="classes.xhtml#class-objects" />  
+        </navPoint>
+        <navPoint id="navPoint104" playOrder="85">
+          <navLabel>
+            <text>Instance Objects</text>
+          </navLabel>
+          <content src="classes.xhtml#instance-objects" />  
+        </navPoint>
+        <navPoint id="navPoint105" playOrder="86">
+          <navLabel>
+            <text>Method Objects</text>
+          </navLabel>
+          <content src="classes.xhtml#method-objects" />  
+        </navPoint>
+        <navPoint id="navPoint106" playOrder="87">
+          <navLabel>
+            <text>Class and Instance Variables</text>
+          </navLabel>
+          <content src="classes.xhtml#class-and-instance-variables" />  
+        </navPoint>
+      </navPoint>
+      <navPoint id="navPoint107" playOrder="88">
+        <navLabel>
+          <text>Random Remarks</text>
+        </navLabel>
+        <content src="classes.xhtml#random-remarks" />  
+      </navPoint>
+      <navPoint id="navPoint108" playOrder="89">
+        <navLabel>
+          <text>Inheritance</text>
+        </navLabel>
+        <content src="classes.xhtml#inheritance" />  
+        <navPoint id="navPoint109" playOrder="89">
+          <navLabel>
+            <text>Inheritance</text>
+          </navLabel>
+          <content src="classes.xhtml#inheritance" />  
+        </navPoint>
+        <navPoint id="navPoint110" playOrder="90">
+          <navLabel>
+            <text>Multiple Inheritance</text>
+          </navLabel>
+          <content src="classes.xhtml#multiple-inheritance" />  
+        </navPoint>
+      </navPoint>
+      <navPoint id="navPoint111" playOrder="91">
+        <navLabel>
+          <text>Private Variables</text>
+        </navLabel>
+        <content src="classes.xhtml#private-variables" />  
+      </navPoint>
+      <navPoint id="navPoint112" playOrder="92">
+        <navLabel>
+          <text>Odds and Ends</text>
+        </navLabel>
+        <content src="classes.xhtml#odds-and-ends" />  
+      </navPoint>
+      <navPoint id="navPoint113" playOrder="93">
+        <navLabel>
+          <text>Iterators</text>
+        </navLabel>
+        <content src="classes.xhtml#iterators" />  
+      </navPoint>
+      <navPoint id="navPoint114" playOrder="94">
+        <navLabel>
+          <text>Generators</text>
+        </navLabel>
+        <content src="classes.xhtml#generators" />  
+      </navPoint>
+      <navPoint id="navPoint115" playOrder="95">
+        <navLabel>
+          <text>Generator Expressions</text>
+        </navLabel>
+        <content src="classes.xhtml#generator-expressions" />  
+      </navPoint>
+    </navPoint>
+    <navPoint id="navPoint116" playOrder="96">
+      <navLabel>
+        <text>Brief Tour of the Standard Library</text>
+      </navLabel>
+      <content src="stdlib.xhtml" />  
+      <navPoint id="navPoint117" playOrder="96">
+        <navLabel>
+          <text>Brief Tour of the Standard Library</text>
+        </navLabel>
+        <content src="stdlib.xhtml" />  
+      </navPoint>
+      <navPoint id="navPoint118" playOrder="97">
+        <navLabel>
+          <text>Operating System Interface</text>
+        </navLabel>
+        <content src="stdlib.xhtml#operating-system-interface" />  
+      </navPoint>
+      <navPoint id="navPoint119" playOrder="98">
+        <navLabel>
+          <text>File Wildcards</text>
+        </navLabel>
+        <content src="stdlib.xhtml#file-wildcards" />  
+      </navPoint>
+      <navPoint id="navPoint120" playOrder="99">
+        <navLabel>
+          <text>Command Line Arguments</text>
+        </navLabel>
+        <content src="stdlib.xhtml#command-line-arguments" />  
+      </navPoint>
+      <navPoint id="navPoint121" playOrder="100">
+        <navLabel>
+          <text>Error Output Redirection and Program Termination</text>
+        </navLabel>
+        <content src="stdlib.xhtml#error-output-redirection-and-program-termination" />  
+      </navPoint>
+      <navPoint id="navPoint122" playOrder="101">
+        <navLabel>
+          <text>String Pattern Matching</text>
+        </navLabel>
+        <content src="stdlib.xhtml#string-pattern-matching" />  
+      </navPoint>
+      <navPoint id="navPoint123" playOrder="102">
+        <navLabel>
+          <text>Mathematics</text>
+        </navLabel>
+        <content src="stdlib.xhtml#mathematics" />  
+      </navPoint>
+      <navPoint id="navPoint124" playOrder="103">
+        <navLabel>
+          <text>Internet Access</text>
+        </navLabel>
+        <content src="stdlib.xhtml#internet-access" />  
+      </navPoint>
+      <navPoint id="navPoint125" playOrder="104">
+        <navLabel>
+          <text>Dates and Times</text>
+        </navLabel>
+        <content src="stdlib.xhtml#dates-and-times" />  
+      </navPoint>
+      <navPoint id="navPoint126" playOrder="105">
+        <navLabel>
+          <text>Data Compression</text>
+        </navLabel>
+        <content src="stdlib.xhtml#data-compression" />  
+      </navPoint>
+      <navPoint id="navPoint127" playOrder="106">
+        <navLabel>
+          <text>Performance Measurement</text>
+        </navLabel>
+        <content src="stdlib.xhtml#performance-measurement" />  
+      </navPoint>
+      <navPoint id="navPoint128" playOrder="107">
+        <navLabel>
+          <text>Quality Control</text>
+        </navLabel>
+        <content src="stdlib.xhtml#quality-control" />  
+      </navPoint>
+      <navPoint id="navPoint129" playOrder="108">
+        <navLabel>
+          <text>Batteries Included</text>
+        </navLabel>
+        <content src="stdlib.xhtml#batteries-included" />  
+      </navPoint>
+    </navPoint>
+    <navPoint id="navPoint130" playOrder="109">
+      <navLabel>
+        <text>Brief Tour of the Standard Library — Part II</text>
+      </navLabel>
+      <content src="stdlib2.xhtml" />  
+      <navPoint id="navPoint131" playOrder="109">
+        <navLabel>
+          <text>Brief Tour of the Standard Library — Part II</text>
+        </navLabel>
+        <content src="stdlib2.xhtml" />  
+      </navPoint>
+      <navPoint id="navPoint132" playOrder="110">
+        <navLabel>
+          <text>Output Formatting</text>
+        </navLabel>
+        <content src="stdlib2.xhtml#output-formatting" />  
+      </navPoint>
+      <navPoint id="navPoint133" playOrder="111">
+        <navLabel>
+          <text>Templating</text>
+        </navLabel>
+        <content src="stdlib2.xhtml#templating" />  
+      </navPoint>
+      <navPoint id="navPoint134" playOrder="112">
+        <navLabel>
+          <text>Working with Binary Data Record Layouts</text>
+        </navLabel>
+        <content src="stdlib2.xhtml#working-with-binary-data-record-layouts" />  
+      </navPoint>
+      <navPoint id="navPoint135" playOrder="113">
+        <navLabel>
+          <text>Multi-threading</text>
+        </navLabel>
+        <content src="stdlib2.xhtml#multi-threading" />  
+      </navPoint>
+      <navPoint id="navPoint136" playOrder="114">
+        <navLabel>
+          <text>Logging</text>
+        </navLabel>
+        <content src="stdlib2.xhtml#logging" />  
+      </navPoint>
+      <navPoint id="navPoint137" playOrder="115">
+        <navLabel>
+          <text>Weak References</text>
+        </navLabel>
+        <content src="stdlib2.xhtml#weak-references" />  
+      </navPoint>
+      <navPoint id="navPoint138" playOrder="116">
+        <navLabel>
+          <text>Tools for Working with Lists</text>
+        </navLabel>
+        <content src="stdlib2.xhtml#tools-for-working-with-lists" />  
+      </navPoint>
+      <navPoint id="navPoint139" playOrder="117">
+        <navLabel>
+          <text>Decimal Floating-Point Arithmetic</text>
+        </navLabel>
+        <content src="stdlib2.xhtml#decimal-floating-point-arithmetic" />  
+      </navPoint>
+    </navPoint>
+    <navPoint id="navPoint140" playOrder="118">
+      <navLabel>
+        <text>Virtual Environments and Packages</text>
+      </navLabel>
+      <content src="venv.xhtml" />  
+      <navPoint id="navPoint141" playOrder="118">
+        <navLabel>
+          <text>Virtual Environments and Packages</text>
+        </navLabel>
+        <content src="venv.xhtml" />  
+      </navPoint>
+      <navPoint id="navPoint142" playOrder="119">
+        <navLabel>
+          <text>Introduction</text>
+        </navLabel>
+        <content src="venv.xhtml#introduction" />  
+      </navPoint>
+      <navPoint id="navPoint143" playOrder="120">
+        <navLabel>
+          <text>Creating Virtual Environments</text>
+        </navLabel>
+        <content src="venv.xhtml#creating-virtual-environments" />  
+      </navPoint>
+      <navPoint id="navPoint144" playOrder="121">
+        <navLabel>
+          <text>Managing Packages with pip</text>
+        </navLabel>
+        <content src="venv.xhtml#managing-packages-with-pip" />  
+      </navPoint>
+    </navPoint>
+    <navPoint id="navPoint145" playOrder="122">
+      <navLabel>
+        <text>What Now?</text>
+      </navLabel>
+      <content src="whatnow.xhtml" />  
+    </navPoint>
+    <navPoint id="navPoint146" playOrder="123">
+      <navLabel>
+        <text>Interactive Input Editing and History Substitution</text>
+      </navLabel>
+      <content src="interactive.xhtml" />  
+      <navPoint id="navPoint147" playOrder="123">
+        <navLabel>
+          <text>Interactive Input Editing and History Substitution</text>
+        </navLabel>
+        <content src="interactive.xhtml" />  
+      </navPoint>
+      <navPoint id="navPoint148" playOrder="124">
+        <navLabel>
+          <text>Tab Completion and History Editing</text>
+        </navLabel>
+        <content src="interactive.xhtml#tab-completion-and-history-editing" />  
+      </navPoint>
+      <navPoint id="navPoint149" playOrder="125">
+        <navLabel>
+          <text>Alternatives to the Interactive Interpreter</text>
+        </navLabel>
+        <content src="interactive.xhtml#alternatives-to-the-interactive-interpreter" />  
+      </navPoint>
+    </navPoint>
+    <navPoint id="navPoint150" playOrder="126">
+      <navLabel>
+        <text>Floating-Point Arithmetic:  Issues and Limitations</text>
+      </navLabel>
+      <content src="floatingpoint.xhtml" />  
+      <navPoint id="navPoint151" playOrder="126">
+        <navLabel>
+          <text>Floating-Point Arithmetic:  Issues and Limitations</text>
+        </navLabel>
+        <content src="floatingpoint.xhtml" />  
+      </navPoint>
+      <navPoint id="navPoint152" playOrder="127">
+        <navLabel>
+          <text>Representation Error</text>
+        </navLabel>
+        <content src="floatingpoint.xhtml#representation-error" />  
+      </navPoint>
+    </navPoint>
+    <navPoint id="navPoint153" playOrder="128">
+      <navLabel>
+        <text>Appendix</text>
+      </navLabel>
+      <content src="appendix.xhtml" />  
+      <navPoint id="navPoint154" playOrder="128">
+        <navLabel>
+          <text>Appendix</text>
+        </navLabel>
+        <content src="appendix.xhtml" />  
+      </navPoint>
+      <navPoint id="navPoint155" playOrder="129">
+        <navLabel>
+          <text>Interactive Mode</text>
+        </navLabel>
+        <content src="appendix.xhtml#interactive-mode" />  
+        <navPoint id="navPoint156" playOrder="129">
+          <navLabel>
+            <text>Interactive Mode</text>
+          </navLabel>
+          <content src="appendix.xhtml#interactive-mode" />  
+        </navPoint>
+        <navPoint id="navPoint157" playOrder="130">
+          <navLabel>
+            <text>Error Handling</text>
+          </navLabel>
+          <content src="appendix.xhtml#error-handling" />  
+        </navPoint>
+        <navPoint id="navPoint158" playOrder="131">
+          <navLabel>
+            <text>Executable Python Scripts</text>
+          </navLabel>
+          <content src="appendix.xhtml#executable-python-scripts" />  
+        </navPoint>
+        <navPoint id="navPoint159" playOrder="132">
+          <navLabel>
+            <text>The Interactive Startup File</text>
+          </navLabel>
+          <content src="appendix.xhtml#the-interactive-startup-file" />  
+        </navPoint>
+        <navPoint id="navPoint160" playOrder="133">
+          <navLabel>
+            <text>The Customization Modules</text>
+          </navLabel>
+          <content src="appendix.xhtml#the-customization-modules" />  
+        </navPoint>
+      </navPoint>
+    </navPoint>
+  </navMap>
+</ncx>
